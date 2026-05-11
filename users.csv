@@ -1,0 +1,7 @@
+username,password,email,failed_login_attempts,logged_in,role
+Cedric,monmotdepasse123,cedric@example.com,0,False,user
+Marie,azerty2025,marie@example.com,0,False,user
+Julien,123456,julien@example.com,0,False,user
+Emma,secret2026,emma@example.com,0,False,user
+utilisateur,utilisateurMDP,utilisateur@gmail.com,0,False,user
+root,rootMDP,admin@gmail.com,0,False,amdin
